@@ -27,7 +27,7 @@ Je travaille à l'intersection de la **santé publique, du changement climatique
 ### 📌 Projets & Recherches
 
 * 🦠 **[Prédiction Ebola - RDC](https://github.com/sylviempwek/projet_final)**  
-  *Application web Streamlit basée sur un modèle de régression linéaire pour prédire les cas confirmés d'Ebola à partir de données climatiques et environnementales.*
+  *Application web Streamlit basée sur un modèle de régression linéaire pour prédire les cas confirmés d'Ebola à partir de données climatiques et environnementales.( NOTA: Nous avons utilisé les données simulées pour la réalisation de ce travail) *
 
 * 🌡️ **Modélisation Climat-Malnutrition Infantile** *(En cours)*  
   *Analyse des relations entre variables climatiques (ERA5-Land), malnutrition aiguë sévère et maladies associées chez les enfants de moins de 5 ans avec Python.*
