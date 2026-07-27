@@ -12,7 +12,6 @@ Diplômée en **Sciences Informatiques** (UNIKIN) et actuellement en **Master 2 
 
 Je travaille à l'intersection de la **santé publique, du changement climatique et de l'intelligence artificielle**. Mon objectif est de développer des modèles prédictifs et spatiaux pour mieux comprendre l'impact des facteurs environnementaux et climatiques sur la propagation des maladies.
 
----
 
 ### 🛠️ Compétences & Outils
 
