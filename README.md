@@ -1,4 +1,4 @@
-# 👋 Salut, moi c'est Sylvie MPWEKELA !
+# Salut, moi c'est Sylvie MPWEKELA !
 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=sylviempwek.sylviempwek)
 
