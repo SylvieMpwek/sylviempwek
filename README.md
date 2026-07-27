@@ -38,13 +38,13 @@ Je travaille à l'intersection de la **santé publique, du changement climatique
 
 ### 🎓 Formations Recentes
 
-* 🦠 **Modélisation des maladies infectieuses** (Modèles compartimentaux appliqués au paludisme avec R) – *LabEF Bénin (2026)*
+* 🦠 **Modélisation des maladies infectieuses** (Modèles compartimentaux appliqués au paludisme avec R) – *LABEF Bénin (2026)*
 * 📊 **Intensive Data Science Training** – *ACE-B Bamako, Mali (2026)*
-* 🗺️ **Modèles de régression spatiale** – *LabEF Bénin (2026)*
+* 🗺️ **Modèles de régression spatiale** – *LABEF Bénin (2026)*
 * 🎓 **MSc 2 Modélisation appliquée en Santé Globale** – *INOHA (En cours)*
 
 
 ### 📬 Me contacter
 
-* 💼 **LinkedIn :** [Sylvie Mpwekela](https://linkedin.com/in/sylvie.mpwekela-467669359)
+* 💼 **LinkedIn :** https://linkedin.com/in/sylvie.mpwekela-467669359
 * 📧 **Email :** sylvie.mpwekela11@gmail.com
