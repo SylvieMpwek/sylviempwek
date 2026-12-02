@@ -1,7 +1,7 @@
 
 ![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=sylviempwek.sylviempwek)
 
-# Bonjour, je suis Sylvie Mpwekela Mutshita 👋
+# Bonjour, je suis Sylvie Mpwekela Mutshita
 
 **Informaticienne & Data Analyst | Spécialisée en Santé Globale, Climat & IA**
  Kinshasa, République démocratique du Congo
